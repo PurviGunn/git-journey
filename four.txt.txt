@@ -5,3 +5,4 @@ heloooooooooooooooooooooooo
 four
 main
 hey i am amking changes in remote repo
+hey now i am using git fetch and merge simultaneously ie git pull
