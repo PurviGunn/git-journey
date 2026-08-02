@@ -1,1 +1,3 @@
 three
+heyyy gain i am working in local i mean working directory
+and! y wifi is not working so i cannot use my GitHub therefore i will push this text using git 
